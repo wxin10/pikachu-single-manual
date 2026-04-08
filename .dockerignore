@@ -1,0 +1,16 @@
+.git
+.gitignore
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+.DS_Store
+**/.DS_Store
+
+pikachu/.git
+pikachu/.github
+pikachu/wiki
+pikachu/test
+pikachu/Dockerfile
+pikachu/README.md
+pikachu/LICENSE
